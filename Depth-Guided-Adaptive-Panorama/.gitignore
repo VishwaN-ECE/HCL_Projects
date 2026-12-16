@@ -1,0 +1,23 @@
+# Python environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Environment and secrets
+.env
+
+# IDE files
+.vscode/
+.idea/
+
+# Generated runs and temporary outputs
+runs/
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
